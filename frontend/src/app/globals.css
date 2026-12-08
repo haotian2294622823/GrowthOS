@@ -1,0 +1,117 @@
+/* 预置基础排版样式：你直接写原生 HTML 标签（main / h1 / input / button / ul / video）就会自动好看，无需操心 CSS */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f8fafc;
+  color: #0f172a;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+    "Microsoft YaHei", sans-serif;
+  line-height: 1.6;
+}
+
+main {
+  max-width: 820px;
+  margin: 32px auto;
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+}
+
+h1, h2, h3 {
+  margin-top: 0;
+}
+
+a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+input, select {
+  padding: 8px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+  margin-right: 8px;
+}
+
+button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+video {
+  width: 100%;
+  max-width: 720px;
+  background: #000;
+  border-radius: 8px;
+  margin-top: 12px;
+}
+
+/* 网格容器：根据屏幕宽度自动排成多列，每张卡片至少 240px 宽 */
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+/* 单张课程卡片 */
+.course-card {
+  display: block;
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  color: #0f172a;
+  transition: all 0.18s ease; /* 让悬停动画丝滑过渡，不生硬 */
+}
+
+/* 鼠标移上去时：微微上浮 2px + 边框亮起 + 柔和投影 */
+.course-card:hover {
+  text-decoration: none;
+  border-color: #2563eb;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.08);
+}
+
+.course-tag {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.course-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 6px 0 14px;
+}
+
+.course-action {
+  font-size: 13px;
+  font-weight: 500;
+  color: #2563eb;
+}
